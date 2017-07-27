@@ -1,1 +1,2 @@
 * travis-ci
+* Better documentation

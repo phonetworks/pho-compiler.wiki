@@ -18,6 +18,8 @@ https://github.com/phonetworks/pho-compiler/blob/master/src/Pho/Compiler/V1/Fiel
 
 see https://github.com/phonetworks/pho-framework/blob/master/src/Pho/Framework/FieldHelper.php for processing of these constraints.
 
+https://github.com/webmozart/assert is used to assert constraints.
+
 
 https://github.com/phonetworks/pho-compiler/blob/master/src/Pho/Compiler/V1/NodePropertiesArgumentAnalyzer.php
 

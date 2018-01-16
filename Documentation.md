@@ -21,7 +21,15 @@ see https://github.com/phonetworks/pho-framework/blob/master/src/Pho/Framework/F
 
 https://github.com/webmozart/assert is used to assert constraints.
 
-https://github.com/vlucas/valitron is used to assert format constraints.
+https://github.com/vlucas/valitron is used to assert format constraints. Possible formats are:
+
+```
+                         "numeric",
+                         "ip",
+                         "email",
+                         "url",
+                         "creditCard"
+```
 
 
 https://github.com/phonetworks/pho-compiler/blob/master/src/Pho/Compiler/V1/NodePropertiesArgumentAnalyzer.php

@@ -13,12 +13,15 @@ https://github.com/phonetworks/pho-compiler/blob/master/src/Pho/Compiler/V1/Fiel
             "regex" => null, // string
             "greaterThan" => null, // int
             "lessThan" => null, // int
+            "format" => null, // string
         ];
 ```
 
 see https://github.com/phonetworks/pho-framework/blob/master/src/Pho/Framework/FieldHelper.php for processing of these constraints.
 
 https://github.com/webmozart/assert is used to assert constraints.
+
+https://github.com/vlucas/valitron is used to assert format constraints.
 
 
 https://github.com/phonetworks/pho-compiler/blob/master/src/Pho/Compiler/V1/NodePropertiesArgumentAnalyzer.php
